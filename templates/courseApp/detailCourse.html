@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Detail</title>
+</head>
+<body>
+    <h1>Course Details of {{course.name}}</h1>
+    <ul>
+        <li><h3>Name : {{course.name}}</h3></li>
+        <li><h3>Description : {{course.description}}</h3></li>
+        <li><h3>Instructor : {{course.instructor}}</h3></li>
+        <li><h3>Ratings : {{course.ratings}}</h3></li><br>
+    </ul>
+    <h2><a href="/update/{{course.id}}">Update</a></h2>
+    <h2><a href="/delete/{{course.id}}">Delete</a></h2><br><br>
+    <h2><a href="/">Course Lists</a></h2>
+</body>
+</html>
